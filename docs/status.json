@@ -8,7 +8,7 @@
     "overall_total": 136,
     "passed": true
   },
-  "generated_at": "2026-12-05T02:46:29+09:00",
+  "generated_at": "2026-12-05T11:47:51+09:00",
   "rankings": {
     "ok_sources": 9,
     "total_sources": 10
@@ -121,7 +121,7 @@
     },
     {
       "count": 8,
-      "detail": "bozo=1: <unknown>:4249:28: not well-formed (invalid token)",
+      "detail": "bozo=1: <unknown>:4583:28: not well-formed (invalid token)",
       "kind": "feed",
       "name": "WWDJAPAN",
       "status": "ok"
